@@ -1,5 +1,4 @@
 
-![Discord Presence](assets/discord-monochrome.svg)
 
 ## stuff i work with
 
