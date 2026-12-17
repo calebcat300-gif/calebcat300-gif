@@ -1,39 +1,32 @@
-# endorphins
+### caleb / endorphins
 
-*the only way out is within.*
+Machine learning, low-level systems, and computer architecture.
 
-Interested in machine learning, systems engineering, and
-computation at the hardware level.
+Interested in the intersection of neural computation and hardware,
+particularly efficient inference, memory hierarchies, and GPU execution.
 
-## Research & Development
+#### Research interests
 
-- Native LLM inference and execution runtimes
-- GPU computing and kernel optimization
-- Memory hierarchies and allocation strategies
+- LLM inference and execution runtimes
 - Mixture-of-experts architectures
-- Computer architecture and reverse engineering
+- GPU kernels and heterogeneous computing
+- Quantization and memory optimization
+- Computer architecture and binary analysis
 
-## Technical Stack
+#### Current work
 
-| Domain | Technologies |
-| :--- | :--- |
-| Systems | C, C++, x86-64 Assembly |
-| Compute | Metal, PTX, PyTorch, TensorFlow |
-| Inference | llama.cpp, SGLang, Ollama |
-| Backend | Go, Elixir, Node.js, PostgreSQL, Redis |
-| Frontend | TypeScript, React, Vue, Three.js, WebGL, Tailwind CSS |
-| Scripting | Python, Lua, Bash, PowerShell |
-| Infrastructure | NixOS, Linux, Docker, CMake, Git |
-| Binary Analysis | Ghidra, Binary Ninja |
-| Databases | PostgreSQL, SQLite, MySQL, MongoDB |
+[**syntax**](https://github.com/calebcat300-gif/syntax) —
+An experimental native inference engine and terminal coding agent.
 
-## Current Work
+#### Technologies
 
-**Syntax** — An experimental native inference engine and
-terminal coding agent exploring hardware-aware execution
-and memory-efficient local inference.
+**Systems** — C, C++, x86-64, Metal, PTX  
+**Machine learning** — PyTorch, TensorFlow, llama.cpp, SGLang  
+**Languages** — Python, Go, Elixir, TypeScript, Lua  
+**Infrastructure** — Linux, NixOS, Docker, CMake  
+**Binary analysis** — Ghidra, Binary Ninja  
 
 ---
 
-[Website](https://endorphins.wiki/) ·
-[X](https://x.com/endorphinsx64)
+[endorphins.wiki](https://endorphins.wiki/) ·
+[x.com/endorphinsx64](https://x.com/endorphinsx64)
